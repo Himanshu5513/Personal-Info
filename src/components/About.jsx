@@ -13,22 +13,27 @@ const About = () => {
         <div className="about-text">
 
           <h3>
-            Passionate Frontend Developer
+            Aspiring Full-Stack Developer
           </h3>
 
           <p>
-            I'm a BCA student and aspiring Full Stack Developer
-            with a strong interest in modern web development.
+            I'm a BCA student who enjoys turning ideas into useful,
+            easy-to-use web experiences. I work mainly with React,
+            JavaScript, HTML and CSS, with a growing interest in
+            building complete applications.
           </p>
 
           <p>
-            I enjoy creating clean, responsive and interactive
-            websites using React.js, JavaScript, HTML and CSS.
+            I’m learning the MERN stack by exploring how the frontend,
+            APIs, authentication and databases fit together. I like
+            breaking a project into manageable parts and improving it
+            through hands-on practice.
           </p>
 
           <p>
-            Currently, I'm improving my React skills and working
-            towards becoming a professional Full Stack Developer.
+            I’m also currently exploring generative AI and LLMs, with
+            the goal of integrating practical AI features into future
+            web projects.
           </p>
 
         </div>
@@ -36,23 +41,23 @@ const About = () => {
         <div className="about-info">
 
           <div className="info-card">
-            <h3>01+</h3>
-            <p>Years Learning</p>
+            <h3>Frontend</h3>
+            <p>React, JavaScript & responsive UI</p>
           </div>
 
           <div className="info-card">
-            <h3>10+</h3>
-            <p>Projects</p>
+            <h3>Full-Stack</h3>
+            <p>Learning Node.js, Express & MongoDB</p>
           </div>
 
           <div className="info-card">
-            <h3>5+</h3>
-            <p>Technologies</p>
+            <h3>Currently Learning</h3>
+            <p>Generative AI & LLM integration</p>
           </div>
 
           <div className="info-card">
-            <h3>100%</h3>
-            <p>Passion</p>
+            <h3>My Approach</h3>
+            <p>Learn by building and iterating</p>
           </div>
 
         </div>
